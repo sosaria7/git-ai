@@ -1066,7 +1066,7 @@ dependencies = [
 
 [[package]]
 name = "git-ai"
-version = "1.7.6-ahn"
+version = "1.7.7-ahn"
 dependencies = [
  "chrono",
  "clap",

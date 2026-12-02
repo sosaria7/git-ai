@@ -1,0 +1,16 @@
+Cargo.lock
+  h_4c50c706f88625 1069
+Cargo.toml
+  h_4c50c706f88625 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "01005d4b438febd98903d9fe22b7df2910e1c5f1",
+  "prompts": {},
+  "humans": {
+    "h_4c50c706f88625": {
+      "author": "Keonwoo Kim <sosaria7@gmail.com>"
+    }
+  }
+}

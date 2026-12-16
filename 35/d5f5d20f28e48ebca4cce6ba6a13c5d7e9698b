@@ -1,0 +1,14 @@
+Cargo.lock
+  h_90fee2829dd2aa 1069
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7-ahn",
+  "base_commit_sha": "35d5f5d20f28e48ebca4cce6ba6a13c5d7e9698b",
+  "prompts": {},
+  "humans": {
+    "h_90fee2829dd2aa": {
+      "author": "sosaria <sosaria@ahnlab.com>"
+    }
+  }
+}

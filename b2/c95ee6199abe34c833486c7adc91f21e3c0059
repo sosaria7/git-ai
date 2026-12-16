@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6-ahn",
+  "base_commit_sha": "b2c95ee6199abe34c833486c7adc91f21e3c0059",
+  "prompts": {},
+  "humans": {
+    "h_4c50c706f88625": {
+      "author": "Keonwoo Kim <sosaria7@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7-ahn",
+  "base_commit_sha": "50620929066359bf7a69502a47023f3b6749f017",
+  "prompts": {},
+  "humans": {
+    "h_90fee2829dd2aa": {
+      "author": "sosaria <sosaria@ahnlab.com>"
+    }
+  }
+}
